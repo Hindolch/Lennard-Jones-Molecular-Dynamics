@@ -28,7 +28,11 @@ A real-time **2D molecular dynamics simulation** using the Lennard-Jones potenti
 ## 🎥 Demo
 
 * Simulation runs via the executable (`app.exe`)
-* Record the window using screen capture tools (e.g., OBS / Xbox Game Bar)
+
+
+https://github.com/user-attachments/assets/6b3bd8e3-11cc-4bb8-9d6a-f327ce0ea75b
+
+
 
 ---
 
